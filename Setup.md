@@ -5,7 +5,14 @@
 
 ## Install
 
-Install [cypress](https://www.npmjs.com/package/cypress), [@badeball/cypress-cucumber-preprocessor](https://www.npmjs.com/package/@badeball/cypress-cucumber-preprocessor), [@bahmutov/cypress-esbuild-preprocessor](https://www.npmjs.com/package/@bahmutov/cypress-esbuild-preprocessor), and [cypress-cucumber-steps](https://www.npmjs.com/package/cypress-cucumber-steps) with NPM:
+Dependencies:
+
+- [cypress](https://www.npmjs.com/package/cypress)
+- [@badeball/cypress-cucumber-preprocessor](https://www.npmjs.com/package/@badeball/cypress-cucumber-preprocessor)
+- [@bahmutov/cypress-esbuild-preprocessor](https://www.npmjs.com/package/@bahmutov/cypress-esbuild-preprocessor)
+- [cypress-cucumber-steps](https://www.npmjs.com/package/cypress-cucumber-steps)
+
+Install with NPM:
 
 ```sh
 npm install --save-dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
