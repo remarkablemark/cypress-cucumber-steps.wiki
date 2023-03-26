@@ -36,6 +36,7 @@ Follow cypress-cucumber-preprocessor's [quick start](https://github.com/badeball
 If you're using TypeScript, update `cypress.config.ts`:
 
 ```ts
+// cypress.config.ts
 import { defineConfig } from 'cypress';
 import createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 import { addCucumberPreprocessorPlugin } from '@badeball/cypress-cucumber-preprocessor';
@@ -59,6 +60,7 @@ export default defineConfig({
 Or if you're using JavaScript, update `cypress.config.js`:
 
 ```js
+// cypress.config.js
 const { defineConfig } = require('cypress');
 const createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 const { addCucumberPreprocessorPlugin } = require('@badeball/cypress-cucumber-preprocessor');
@@ -90,12 +92,14 @@ mkdir -p cypress/support/step_definitions/
 If you're using TypeScript, create `cypress/support/step_definitions/index.ts`:
 
 ```ts
+cypress/support/step_definitions/index.ts
 import 'cypress-cucumber-steps';
 ```
 
 Or if you're using JavaScript, create `cypress/support/step_definitions/index.js`:
 
 ```js
+// cypress/support/step_definitions/index.js
 require('cypress-cucumber-steps');
 ```
 
@@ -113,4 +117,12 @@ Optionally, if you're using TypeScript, create `cypress/tsconfig.json`:
 }
 ```
 
-Now you can use cypress-cucumber-steps in your feature files!
+Now you can use cypress-cucumber-steps in your feature files:
+
+```gherkin
+# cypress/e2e/example.feature
+When I visit "https://example.com/"
+Then I see text "Example Domain"
+```
+
+See [docs](https://b.remarkabl.org/cypress-cucumber-steps) and [examples](https://github.com/remarkablemark/cypress-cucumber-steps/tree/master/cypress/e2e).
