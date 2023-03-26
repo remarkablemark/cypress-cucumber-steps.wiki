@@ -1,0 +1,116 @@
+## Prerequisites
+
+- [Node.js](https://nodejs.org/)
+- [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) or [Yarn](https://classic.yarnpkg.com/en/docs/install)
+
+## Install
+
+Install [cypress](https://www.npmjs.com/package/cypress), [@badeball/cypress-cucumber-preprocessor](https://www.npmjs.com/package/@badeball/cypress-cucumber-preprocessor), [@bahmutov/cypress-esbuild-preprocessor](https://www.npmjs.com/package/@bahmutov/cypress-esbuild-preprocessor), and [cypress-cucumber-steps](https://www.npmjs.com/package/cypress-cucumber-steps) with NPM:
+
+```sh
+npm install --save-dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
+```
+
+Or with Yarn:
+
+```sh
+yarn add --dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
+```
+
+## Setup cypress
+
+[Open Cypress](https://docs.cypress.io/guides/getting-started/opening-the-app):
+
+```sh
+npx cypress open
+```
+
+Click **E2E Testing**:
+
+![Cypress Testing Types](https://user-images.githubusercontent.com/10594555/227799620-b5ab45a1-b2f3-45d0-876e-ee0a48bd8837.png)
+
+## Setup cypress-cucumber-preprocessor
+
+Follow cypress-cucumber-preprocessor's [quick start](https://github.com/badeball/cypress-cucumber-preprocessor/blob/master/docs/quick-start.md).
+
+If you're using TypeScript, update `cypress.config.ts`:
+
+```ts
+import { defineConfig } from 'cypress';
+import createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
+import { addCucumberPreprocessorPlugin } from '@badeball/cypress-cucumber-preprocessor';
+import createEsbuildPlugin from '@badeball/cypress-cucumber-preprocessor/esbuild';
+
+export default defineConfig({
+  e2e: {
+    specPattern: '**/*.feature',
+    async setupNodeEvents(on, config) {
+      await addCucumberPreprocessorPlugin(on, config);
+      on(
+        'file:preprocessor',
+        createBundler({ plugins: [createEsbuildPlugin(config)] })
+      );
+      return config;
+    },
+  },
+});
+```
+
+Or if you're using JavaScript, update `cypress.config.js`:
+
+```js
+const { defineConfig } = require('cypress');
+const createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
+const { addCucumberPreprocessorPlugin } = require('@badeball/cypress-cucumber-preprocessor');
+const createEsbuildPlugin = require('@badeball/cypress-cucumber-preprocessor/esbuild');
+
+export default defineConfig({
+  e2e: {
+    specPattern: '**/*.feature',
+    async setupNodeEvents(on, config) {
+      await addCucumberPreprocessorPlugin(on, config);
+      on(
+        'file:preprocessor',
+        createBundler({ plugins: [createEsbuildPlugin(config)] })
+      );
+      return config;
+    },
+  },
+});
+```
+
+## Setup cypress-cucumber-steps
+
+Create a directory for the common step definitions:
+
+```sh
+mkdir -p cypress/support/step_definitions/
+```
+
+If you're using TypeScript, create `cypress/support/step_definitions/index.ts`:
+
+```sh
+echo "import 'cypress-cucumber-steps';" > cypress/support/step_definitions/index.ts
+```
+
+Or if you're using JavaScript, create `cypress/support/step_definitions/index.js`:
+
+```sh
+echo "require('cypress-cucumber-steps');" > cypress/support/step_definitions/index.js
+```
+
+Optionally, if you're using TypeScript, create a `cypress/tsconfig.json`:
+
+```json
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "es2021",
+    "types": ["cypress"]
+  },
+  "include": ["../node_modules/cypress", "./**/*.ts"],
+  "exclude": ["node_modules"]
+}
+```
+
+Now you can use cypress-cucumber-steps in your feature files!
