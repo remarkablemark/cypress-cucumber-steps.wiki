@@ -97,14 +97,12 @@ mkdir -p cypress/support/step_definitions/
 If you're using TypeScript, create `cypress/support/step_definitions/index.ts`:
 
 ```ts
-cypress/support/step_definitions/index.ts
 import 'cypress-cucumber-steps';
 ```
 
 Or if you're using JavaScript, create `cypress/support/step_definitions/index.js`:
 
 ```js
-// cypress/support/step_definitions/index.js
 require('cypress-cucumber-steps');
 ```
 
