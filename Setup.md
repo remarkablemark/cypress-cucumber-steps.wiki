@@ -43,7 +43,6 @@ Follow cypress-cucumber-preprocessor's [quick start](https://github.com/badeball
 If you're using TypeScript, update `cypress.config.ts`:
 
 ```ts
-// cypress.config.ts
 import { defineConfig } from 'cypress';
 import createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 import { addCucumberPreprocessorPlugin } from '@badeball/cypress-cucumber-preprocessor';
@@ -67,7 +66,6 @@ export default defineConfig({
 Or if you're using JavaScript, update `cypress.config.js`:
 
 ```js
-// cypress.config.js
 const { defineConfig } = require('cypress');
 const createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 const { addCucumberPreprocessorPlugin } = require('@badeball/cypress-cucumber-preprocessor');
