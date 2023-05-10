@@ -6,6 +6,7 @@
 - [Setup cypress](#setup-cypress)
 - [Setup cypress-cucumber-preprocessor](#setup-cypress-cucumber-preprocessor)
 - [Setup cypress-cucumber-steps](#setup-cypress-cucumber-steps)
+- [Setup IDE](#setup-ide)
 
 </details>
 
@@ -140,3 +141,7 @@ Then I see text "Example Domain"
 ```
 
 See [docs](https://b.remarkabl.org/cypress-cucumber-steps) and [examples](https://github.com/remarkablemark/cypress-cucumber-steps/tree/master/cypress/e2e).
+
+## Setup IDE
+
+[Set up code editor.](Editor)
