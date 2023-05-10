@@ -1,3 +1,14 @@
+<details>
+<summary>Table of Contents</summary>
+
+- [Prerequisites](#prerequisites)
+- [Install](#install)
+- [Setup cypress](#setup-cypress)
+- [Setup cypress-cucumber-preprocessor](#setup-cypress-cucumber-preprocessor)
+- [Setup cypress-cucumber-steps](#setup-cypress-cucumber-steps)
+
+</details>
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/)
