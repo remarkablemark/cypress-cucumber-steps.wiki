@@ -4,6 +4,7 @@
 - [Prerequisites](#prerequisites)
 - [Install](#install)
 - [Setup cypress](#setup-cypress)
+- [Setup TypeScript](#setup-typescript)
 - [Setup cypress-cucumber-preprocessor](#setup-cypress-cucumber-preprocessor)
 - [Setup cypress-cucumber-steps](#setup-cypress-cucumber-steps)
 - [Setup IDE](#setup-ide)
@@ -47,6 +48,28 @@ npx cypress open
 Click **E2E Testing**:
 
 ![Cypress Testing Types](https://user-images.githubusercontent.com/10594555/227799620-b5ab45a1-b2f3-45d0-876e-ee0a48bd8837.png)
+
+## Setup TypeScript
+
+Create `cypress/tsconfig.json`:
+
+```sh
+touch cypress/tsconfig.json
+```
+
+Update the config:
+
+```json
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "es2021",
+    "types": ["cypress"]
+  },
+  "include": ["../node_modules/cypress", "./**/*.ts"],
+  "exclude": ["node_modules"]
+}
+```
 
 ## Setup cypress-cucumber-preprocessor
 
@@ -116,20 +139,6 @@ Or if you're using JavaScript, create `cypress/support/step_definitions/index.js
 
 ```js
 require('cypress-cucumber-steps');
-```
-
-Optionally, if you're using TypeScript, create `cypress/tsconfig.json`:
-
-```json
-{
-  "extends": "../tsconfig.json",
-  "compilerOptions": {
-    "target": "es2021",
-    "types": ["cypress"]
-  },
-  "include": ["../node_modules/cypress", "./**/*.ts"],
-  "exclude": ["node_modules"]
-}
 ```
 
 Now you can use cypress-cucumber-steps in your feature files:
