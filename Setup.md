@@ -152,6 +152,7 @@ echo "require('cypress-cucumber-steps');" > cypress/support/step_definitions/ind
 Now you can use cypress-cucumber-steps in your feature files:
 
 ```sh
+mkdir cypress/e2e/
 touch cypress/e2e/example.feature
 ```
 
