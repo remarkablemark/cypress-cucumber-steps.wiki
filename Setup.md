@@ -95,6 +95,10 @@ export default defineConfig({
       return config;
     },
   },
+  // defaultCommandTimeout: 5000,
+  // retries: {
+  //   runMode: 3,
+  // },
 });
 ```
 
@@ -118,6 +122,10 @@ export default defineConfig({
       return config;
     },
   },
+  // defaultCommandTimeout: 5000,
+  // retries: {
+  //   runMode: 3,
+  // },
 });
 ```
 
