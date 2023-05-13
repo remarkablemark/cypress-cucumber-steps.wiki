@@ -139,17 +139,21 @@ mkdir -p cypress/support/step_definitions/
 
 If you're using TypeScript, create `cypress/support/step_definitions/index.ts`:
 
-```ts
-import 'cypress-cucumber-steps';
+```sh
+echo "import 'cypress-cucumber-steps';" > cypress/support/step_definitions/index.ts
 ```
 
-Or if you're using JavaScript, create `cypress/support/step_definitions/index.js`:
+If you're using JavaScript, create `cypress/support/step_definitions/index.js`:
 
-```js
-require('cypress-cucumber-steps');
+```sh
+echo "require('cypress-cucumber-steps');" > cypress/support/step_definitions/index.js
 ```
 
 Now you can use cypress-cucumber-steps in your feature files:
+
+```sh
+touch cypress/e2e/example.feature
+```
 
 ```gherkin
 # cypress/e2e/example.feature
@@ -161,4 +165,4 @@ See [docs](https://b.remarkabl.org/cypress-cucumber-steps) and [examples](https:
 
 ## Setup IDE
 
-[Set up code editor.](Editor)
+[Set up your code editor.](Editor)
