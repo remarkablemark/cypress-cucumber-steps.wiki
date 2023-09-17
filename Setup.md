@@ -160,7 +160,7 @@ touch cypress/e2e/example.feature
 
 ```gherkin
 # cypress/e2e/example.feature
-When I visit "https://example.com/"
+Given I visit "https://example.com/"
 Then I see text "Example Domain"
 ```
 
