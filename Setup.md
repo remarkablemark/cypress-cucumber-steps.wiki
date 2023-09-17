@@ -78,10 +78,10 @@ Follow cypress-cucumber-preprocessor's [quick start](https://github.com/badeball
 If you're using TypeScript, update `cypress.config.ts`:
 
 ```ts
-import { defineConfig } from 'cypress';
-import createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 import { addCucumberPreprocessorPlugin } from '@badeball/cypress-cucumber-preprocessor';
-import createEsbuildPlugin from '@badeball/cypress-cucumber-preprocessor/esbuild';
+import { createEsbuildPlugin } from '@badeball/cypress-cucumber-preprocessor/esbuild';
+import createBundler from '@bahmutov/cypress-esbuild-preprocessor';
+import { defineConfig } from 'cypress';
 
 export default defineConfig({
   e2e: {
@@ -106,10 +106,10 @@ export default defineConfig({
 Or if you're using JavaScript, update `cypress.config.js`:
 
 ```js
-const { defineConfig } = require('cypress');
-const createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
 const { addCucumberPreprocessorPlugin } = require('@badeball/cypress-cucumber-preprocessor');
-const createEsbuildPlugin = require('@badeball/cypress-cucumber-preprocessor/esbuild');
+const { createEsbuildPlugin } = require('@badeball/cypress-cucumber-preprocessor/esbuild');
+const createBundler = require('@bahmutov/cypress-esbuild-preprocessor');
+const { defineConfig } = require('cypress');
 
 export default defineConfig({
   e2e: {
