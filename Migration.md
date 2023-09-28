@@ -5,7 +5,7 @@
 
 ## [3.0.0](https://github.com/remarkablemark/cypress-cucumber-steps/releases/tag/v3.0.0)
 
-| Removed Step | Replacement Step |
+| Removed Step | Replaced Step |
 | --- | --- |
 | I see element has attribute {string} equal to {string} | I see element attribute {string} equals {string} |
 | I see element has attribute {string} containing {string} | I see element attribute {string} contains {string} |
@@ -16,7 +16,7 @@
 
 ## [2.0.0](https://github.com/remarkablemark/cypress-cucumber-steps/releases/tag/v2.0.0)
 
-| Removed Step | Replacement Step |
+| Removed Step | Replaced Step |
 | --- | --- |
 | I get element by label text | I find element by label text |
 | I get element by title | I find element by title |
