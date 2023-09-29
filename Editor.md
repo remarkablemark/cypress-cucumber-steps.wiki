@@ -13,18 +13,16 @@ Open [VS Code Command Palette](https://docs.github.com/en/codespaces/codespaces-
 Open User Settings (JSON)
 ```
 
-Hit <kbd>Enter</kbd> and update `settings.json`:
+Hit <kbd>Enter</kbd> and add the following to your `settings.json`:
 
 ```json
-{
-  "cucumberautocomplete.steps": [
-    "cypress/e2e/**/*.ts",
-    "cypress/support/step_definitions/*.ts",
-    "cypress/support/step_definitions/**/*.ts",
-    "node_modules/cypress-cucumber-steps/**/*.ts"
-  ],
-  "cucumberautocomplete.syncfeatures": "cypress/e2e/**/*.feature"
-}
+"cucumberautocomplete.steps": [
+  "cypress/e2e/**/*.ts",
+  "cypress/support/step_definitions/*.ts",
+  "cypress/support/step_definitions/**/*.ts",
+  "node_modules/cypress-cucumber-steps/**/*.ts"
+],
+"cucumberautocomplete.syncfeatures": "cypress/e2e/**/*.feature"
 ```
 
 Autocomplete and go to definitions should be enabled for feature files.
