@@ -10,7 +10,7 @@ Update workflow:
 
 ```yml
 name: cypress
-on: push
+on: push # pull_request
 
 jobs:
   cypress:
@@ -18,17 +18,17 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
         uses: actions/setup-node@v3
 
       - name: Cypress run
-        uses: cypress-io/github-action@v5
+        uses: cypress-io/github-action@v6
         with:
           browser: chrome
-          start: npm start
-          wait-on: 'http://localhost:3000'
+          start: npm start # update start command
+          wait-on: 'http://localhost:3000' # update local url
 
       - name: Record failed screenshots
         if: failure()
