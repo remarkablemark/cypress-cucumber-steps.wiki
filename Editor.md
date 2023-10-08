@@ -18,7 +18,6 @@ Hit <kbd>Enter</kbd> and add the following to your `settings.json`:
 ```json
 "cucumberautocomplete.steps": [
   "cypress/e2e/**/*.ts",
-  "cypress/support/step_definitions/*.ts",
   "cypress/support/step_definitions/**/*.ts",
   "node_modules/cypress-cucumber-steps/**/*.ts"
 ],
