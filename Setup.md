@@ -87,11 +87,16 @@ export default defineConfig({
   e2e: {
     // baseUrl: 'http://localhost:3000',
     specPattern: '**/*.feature',
-    async setupNodeEvents(on, config) {
+    async setupNodeEvents(
+      on: Cypress.PluginEvents,
+      config: Cypress.PluginConfigOptions,
+    ): Promise<Cypress.PluginConfigOptions> {
       await addCucumberPreprocessorPlugin(on, config);
       on(
         'file:preprocessor',
-        createBundler({ plugins: [createEsbuildPlugin(config)] })
+        createBundler({
+          plugins: [createEsbuildPlugin(config)],
+        }),
       );
       return config;
     },
