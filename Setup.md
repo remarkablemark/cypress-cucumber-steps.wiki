@@ -31,7 +31,7 @@ Install with NPM:
 npm install --save-dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
 ```
 
-Or with Yarn:
+Or install with Yarn:
 
 ```sh
 yarn add --dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
@@ -50,6 +50,18 @@ Click **E2E Testing**:
 ![Cypress Testing Types](https://user-images.githubusercontent.com/10594555/227799620-b5ab45a1-b2f3-45d0-876e-ee0a48bd8837.png)
 
 ## Setup TypeScript
+
+Install with NPM:
+
+```sh
+npm install --save-dev typescript
+```
+
+Or install with Yarn:
+
+```sh
+yarn add --dev typescript
+```
 
 Create `cypress/tsconfig.json`:
 
