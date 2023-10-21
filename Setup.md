@@ -67,8 +67,7 @@ Update `cypress/tsconfig.json`:
     "moduleResolution": "nodenext",
     "strict": true,
     "skipLibCheck": true
-  },
-  "include": ["./**/*.ts"]
+  }
 }
 ```
 
