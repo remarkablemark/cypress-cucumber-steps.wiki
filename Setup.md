@@ -118,7 +118,7 @@ export default defineConfig({
 });
 ```
 
-Or if you're using JavaScript, update `cypress.config.js`:
+If you're using JavaScript, update `cypress.config.js`:
 
 ```js
 const { addCucumberPreprocessorPlugin } = require('@badeball/cypress-cucumber-preprocessor');
@@ -151,7 +151,7 @@ export default defineConfig({
 Create a directory for the common step definitions:
 
 ```sh
-mkdir -p cypress/support/step_definitions/
+mkdir -p cypress/support/step_definitions
 ```
 
 If you're using TypeScript, create `cypress/support/step_definitions/index.ts`:
