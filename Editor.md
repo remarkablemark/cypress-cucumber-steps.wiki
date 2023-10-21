@@ -24,4 +24,4 @@ Hit <kbd>Enter</kbd> and add the following to your `settings.json`:
 "cucumberautocomplete.syncfeatures": "cypress/e2e/**/*.feature"
 ```
 
-Autocomplete and go to definitions should be enabled for feature files.
+Autocomplete and go to definitions should now be enabled for feature files.
