@@ -57,7 +57,7 @@ Create `cypress/tsconfig.json`:
 touch cypress/tsconfig.json
 ```
 
-Update `cypress.tsconfig.json`:
+Update `cypress/tsconfig.json`:
 
 ```json
 {
