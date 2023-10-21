@@ -3,8 +3,8 @@
 
 - [Prerequisites](#prerequisites)
 - [Install](#install)
-- [Setup cypress](#setup-cypress)
-- [Setup TypeScript](#setup-typescript)
+- [Setup TypeScript](#setup-typescript-optional)
+- [Setup Cypress](#setup-cypress)
 - [Setup cypress-cucumber-preprocessor](#setup-cypress-cucumber-preprocessor)
 - [Setup cypress-cucumber-steps](#setup-cypress-cucumber-steps)
 - [Setup IDE](#setup-ide)
@@ -37,19 +37,7 @@ Or install with Yarn:
 yarn add --dev cypress @badeball/cypress-cucumber-preprocessor @bahmutov/cypress-esbuild-preprocessor cypress-cucumber-steps
 ```
 
-## Setup cypress
-
-[Open Cypress](https://docs.cypress.io/guides/getting-started/opening-the-app):
-
-```sh
-npx cypress open
-```
-
-Click **E2E Testing**:
-
-![Cypress Testing Types](https://user-images.githubusercontent.com/10594555/227799620-b5ab45a1-b2f3-45d0-876e-ee0a48bd8837.png)
-
-## Setup TypeScript
+## Setup TypeScript (Optional)
 
 Install with NPM:
 
@@ -83,6 +71,18 @@ Update `cypress/tsconfig.json`:
   "include": ["./**/*.ts"]
 }
 ```
+
+## Setup Cypress
+
+[Open Cypress](https://docs.cypress.io/guides/getting-started/opening-the-app):
+
+```sh
+npx cypress open
+```
+
+Click **E2E Testing**:
+
+![Cypress Testing Types](https://user-images.githubusercontent.com/10594555/227799620-b5ab45a1-b2f3-45d0-876e-ee0a48bd8837.png)
 
 ## Setup cypress-cucumber-preprocessor
 
