@@ -6,11 +6,11 @@ Create `.github/workflows/cypress.yml`:
 touch .github/workflows/cypress.yml
 ```
 
-Update workflow:
+Update `.github/workflows/cypress.yml`:
 
 ```yml
 name: cypress
-on: push # pull_request
+on: push # or pull_request
 
 jobs:
   cypress:
@@ -27,8 +27,8 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           browser: chrome
-          start: npm start # update start command
-          wait-on: 'http://localhost:3000' # update local url
+          start: npm start # update start command here
+          wait-on: 'http://localhost:3000' # update server url here
 
       - name: Record failed screenshots
         if: failure()
