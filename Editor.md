@@ -7,7 +7,7 @@
 
 ## Settings
 
-Open [VS Code Command Palette](https://docs.github.com/en/codespaces/codespaces-reference/using-the-vs-code-command-palette-in-codespaces#accessing-the-vs-code-command-palette) with <kbd>F1</kbd> and type:
+Open [VS Code Command Palette](https://docs.github.com/en/codespaces/codespaces-reference/using-the-vs-code-command-palette-in-codespaces#accessing-the-vs-code-command-palette) with <kbd>F1</kbd> (or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>) and type:
 
 ```
 Open User Settings (JSON)
