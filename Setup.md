@@ -167,7 +167,7 @@ If you're using JavaScript, create `cypress/support/step_definitions/index.js`:
 echo "require('cypress-cucumber-steps');" > cypress/support/step_definitions/index.js
 ```
 
-Now you can use cypress-cucumber-steps in your feature files:
+Now you can use `cypress-cucumber-steps` in your feature files:
 
 ```sh
 mkdir cypress/e2e/
