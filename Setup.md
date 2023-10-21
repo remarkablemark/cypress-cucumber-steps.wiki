@@ -57,17 +57,18 @@ Create `cypress/tsconfig.json`:
 touch cypress/tsconfig.json
 ```
 
-Update the config:
+Update `cypress.tsconfig.json`:
 
 ```json
 {
-  "extends": "../tsconfig.json",
   "compilerOptions": {
-    "target": "es2021",
-    "types": ["cypress"]
+    "target": "esnext",
+    "lib": ["dom", "esnext"],
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "skipLibCheck": true
   },
-  "include": ["../node_modules/cypress", "./**/*.ts"],
-  "exclude": ["node_modules"]
+  "include": ["./**/*.ts"]
 }
 ```
 
