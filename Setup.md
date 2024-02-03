@@ -54,10 +54,10 @@ yarn add --dev typescript
 Create `cypress/tsconfig.json`:
 
 ```sh
-touch cypress/tsconfig.json
+mkdir -p cypress && touch cypress/tsconfig.json
 ```
 
-Update `cypress/tsconfig.json`:
+Add to `cypress/tsconfig.json`:
 
 ```json
 {
