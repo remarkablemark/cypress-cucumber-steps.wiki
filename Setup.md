@@ -177,11 +177,33 @@ mkdir -p cypress/e2e && touch cypress/e2e/example.feature
 Update `cypress/e2e/example.feature`:
 
 ```gherkin
-Given I visit "https://example.com/"
-Then I see text "Example Domain"
+Feature: Example
+  Scenario: Visit example site
+    Given I visit "https://example.com/"
+    Then I see text "Example Domain"
 ```
 
-See [docs](https://b.remarkabl.org/cypress-cucumber-steps) and [examples](https://github.com/remarkablemark/cypress-cucumber-steps/tree/master/cypress/e2e).
+See the [docs](https://b.remarkabl.org/cypress-cucumber-steps) and [examples](https://github.com/remarkablemark/cypress-cucumber-steps/tree/master/cypress/e2e).
+
+## Scripts
+
+Create a `package.json` script:
+
+```json
+"cypress:open": "cypress open"
+```
+
+Which allows you to open Cypress with NPM:
+
+```sh
+npm run cypress:open
+```
+
+Or Yarn:
+
+```sh
+yarn cypress:open
+```
 
 ## Setup IDE
 
