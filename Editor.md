@@ -1,11 +1,11 @@
-# Visual Studio Code
+## Visual Studio Code
 
-## Prerequisites
+### Prerequisites
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Cucumber (Gherkin) Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete)
 
-## Settings
+### Settings
 
 Open [VS Code Command Palette](https://docs.github.com/en/codespaces/codespaces-reference/using-the-vs-code-command-palette-in-codespaces#accessing-the-vs-code-command-palette) with <kbd>F1</kbd> (or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>) and type:
 
