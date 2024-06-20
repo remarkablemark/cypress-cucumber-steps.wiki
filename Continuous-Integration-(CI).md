@@ -44,3 +44,23 @@ jobs:
           name: cypress-videos
           path: cypress/videos
 ```
+
+To enable video in `cypress.config.ts`:
+
+```ts
+export default defineConfig({
+  // ...
+  video: true,
+});
+```
+
+To enable retries in `cypress.config.ts`:
+
+```ts
+export default defineConfig({
+  // ...
+  retries: {
+    runMode: 2,
+  },
+});
+```
