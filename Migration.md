@@ -1,7 +1,12 @@
 ## Table of Contents
 
+- [4.0.0](#400)
 - [3.0.0](#300)
 - [2.0.0](#200)
+
+## [4.0.0](https://github.com/remarkablemark/cypress-cucumber-steps/releases/tag/v4.0.0)
+
+Update step "When I set environment variable" to use `Cypress.expose()` instead of `Cypress.env()`, which was removed in Cypress 16.
 
 ## [3.0.0](https://github.com/remarkablemark/cypress-cucumber-steps/releases/tag/v3.0.0)
 
